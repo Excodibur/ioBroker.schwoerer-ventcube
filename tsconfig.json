@@ -16,6 +16,8 @@
 		"moduleResolution": "node",
 		// this is necessary for the automatic typing of the adapter config
 		"resolveJsonModule": true,
+		// do not type-check declaration files of dependencies
+		"skipLibCheck": true,
 
 		// Set this to false if you want to disable the very strict rules (not recommended)
 		"strict": true,

@@ -60,6 +60,9 @@ The ioBroker adapter was tested sucessfully with:
 ## Changelog
 ### **WORK IN PROGRESS**
 - (copilot) Adapter requires node.js >= 22 now
+- (Excodibur) Adapter is tested with node.js 22, 24 and 26
+- (Excodibur) Dependencies have been updated
+- (Excodibur) Admin >= 7.6.17 is required now
 
 See [Changelog](https://github.com/Excodibur/ioBroker.schwoerer-ventcube/blob/master/CHANGELOG.md) for a list of all changes.
 
