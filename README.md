@@ -62,7 +62,7 @@ The ioBroker adapter was tested sucessfully with:
 	Placeholder for the next version (at the beginning of the line):
 	### **WORK IN PROGRESS**
 -->
-### **WORK IN PROGRESS**
+### 2.0.0 (2026-11-30)
 - (copilot) Adapter requires node.js >= 22.12 now
 - (ioBroker-Bot) Adapter requires js-controller >= 6.0.11 now
 - (Excodibur) Adapter is tested with node.js 22, 24 and 26
@@ -87,14 +87,6 @@ The ioBroker adapter was tested sucessfully with:
 * Added info channel to inform about adapter status
 * Redefined state roles to describe available data better
 * Improvements to Adapter termination process
-
-
-### 1.2.0 (2020-09-15)
-* Added missing reconnect behaviour in case Ventcube is not reachable
-* Added connection settings for new reconnect-behaviour
-* Reworked layout ouf settings page
-* (Development) Fixed mock-server connection handling and Windows integration tests
-* (Development) Moved integration tests (windows, Linux, OSX) from Travis to Github Actions
 
 [Older changelogs can be found there](CHANGELOG_OLD.md)
 

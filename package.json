@@ -1,6 +1,6 @@
 {
   "name": "iobroker.schwoerer-ventcube",
-  "version": "1.4.2",
+  "version": "2.0.0",
   "description": "Adapter for Schwoererhaus Ventcube system",
   "author": {
     "name": "Excodibur",

@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "schwoerer-ventcube",
-    "version": "1.4.2",
+    "version": "2.0.0",
     "news": {
+      "2.0.0": {
+        "en": "Adapter requires node.js >= 22.12 now\nAdapter requires js-controller >= 6.0.11 now\nAdapter is tested with node.js 22, 24 and 26\nDependencies have been updated\nUpdated Modbus library jsmodbus to 5.x\nAdmin >= 7.6.20 is required now\nRemoved outdated admin UI files, the adapter uses jsonConfig only",
+        "de": "Adapter benötigt jetzt node.js >= 22.12\nAdapter benötigt jetzt JS-Controller >= 6.0.11\nAdapter getestet mit node.js 22, 24 und 26\nAbhängigkeiten wurden aktualisiert\nModbus-Bibliothek jsmodbus auf 5.x aktualisiert\nAdmin >= 7.6.20 ist jetzt nötig\nVeraltete Admin-Dateien entfernt, Adapter nutzt nur JSONConfig",
+        "ru": "Теперь для адаптера требуется node.js >= 22.12\nТеперь для адаптера требуется js-controller >= 6.0.11\nАдаптер протестирован с помощью node.js 22, 24 и 26\nЗависимости обновлены\nОбновленная библиотека Modbus jsmodbus до версии 5.x\nТеперь требуется Admin >= 7.6.20\nУдалены устаревшие файлы пользовательского интерфейса администратора, адаптер использует только JSONConfig",
+        "pt": "O adaptador exige node.js >= 22.12\nO adaptador exige js-controller >= 6.0.11\nAdaptador testado com node.js 22, 24 e 26\nAs dependências foram atualizadas\nAtualizou a biblioteca Modbus jsmodbus para 5.x\nAdmin >= 7.6.20 é exigido\nRemovido arquivos de UI de admin antigos, o adaptador usa apenas JSONConfig",
+        "nl": "Voor de adapter is nu node.js >= 22.12 nodig\nVoor de adapter is nu een js-controller >= 6.0.11 nodig\nDe adapter is getest met node.js 22, 24 en 26\nAfhankelijkheden zijn bijgewerkt\nModbus-bibliotheek van jsmodbus naar 5.x bijgewerkt\nAdmin >= 7.6.20 is nu vereist\nVerouderde gebruikersinterfacebestanden verwijderd, de adapter gebruikt alleen JSONConfig",
+        "fr": "L'adaptateur nécessite node.js >= 22.12\nL'adaptateur nécessite JS-Controller >= 6.0.11\nAdaptateur testé avec node.js 22, 24 et 26\nLes dépendances ont été mises à jour\nLibrairie Modbus mise à jour vers 5.x\nAdmin >= 7.6.20 est requis\nFichiers admin obsolètes supprimés, l'adaptateur n'utilise que JSONConfig",
+        "it": "L'adattatore richiede node.js >= 22.12 ora\nL'adattatore richiede js-controller >= 6.0.11 ora\nAdattatore testato con node.js 22, 24 e 26\nLe dipendenze sono aggiornate\nLibreria Modbus aggiornata a 5.x\nAdmin >= 7.6.20 è richiesto ora\nRimossi i file admin UI obsoleti, l'adattatore usa solo JSONConfig",
+        "es": "El adaptador necesita node.js >= 22.12 ahora\nEl adaptador ahora requiere js-controller >= 6.0.11\nEl adaptador se prueba con node.js 22, 24 y 26\nSe han actualizado las dependencias\nSe actualizó la biblioteca Modbus jsmodbus a 5.x\nAhora necesita Admin >= 7.6.20\nEliminó los archivos de UI de admin anticuados, el adaptador solo usa JSONConfig",
+        "pl": "Adapter wymaga teraz node.js >= 22.12\nAdapter wymaga teraz js-controller >= 6.0.11\nAdapter jest testowany z node.js 22, 24 i 26\nZależności zostały zaktualizowane\nZaktualizowano bibliotekę Modbus jsmodbus do 5.x\nAdmin >= 7.6.20 jest teraz wymagany\nUsunięto nieaktualne pliki interfejsu użytkownika administratora, adapter używa tylko JSONConfig",
+        "uk": "Тепер адаптер вимагає node.js >= 22.12\nТепер адаптер вимагає js-controller >= 6.0.11\nАдаптер тестується з node.js 22, 24 і 26\nЗалежності оновлено\nОновлена бібліотека Modbus jsmodbus до 5.x\nТепер потрібен Admin >= 7.6.20\nВидалені застарілі файли інтерфейсу адміністратора, адаптер використовує тільки JSONConfig",
+        "zh-cn": "适配器现在需要 node.js >= 22.12\n适配器现在需要 js-controller >= 6.0.11\n适配器使用 node.js 22、24 和 26 进行了测试\n依赖关系已更新\n将 Modbus 库 jsmodbus 更新到 5.x\n现在需要 Admin >= 7.6.20\n移除了过时的管理界面文件，适配器仅使用 JsonConfig"
+      },
       "1.4.2": {
         "en": "Removed test configuration from default adapter values",
         "de": "Testkonfiguration aus Standardadapterwerten entfernt",
@@ -80,19 +93,6 @@
         "pl": "Naprawiono błędy z ujemnymi wartościami funkcji (np. Ujemne temperatury)\nDodano testy integracji i mockerver Ventcube\nPoprawiona jakość kodu (ESLint)\nDodano (release-script) [https://github.com/AlCalzone/release-script] w celu ujednolicenia procesu budowania",
         "uk": "Виправлено помилки з від'ємними значеннями функцій (наприклад, від'ємні температури)\nДодано інтеграційні тести та mock-сервер Ventcube\nПокращено якість коду (ESLint)\nДодано (release-script)[https://github.com/AlCalzone/release-script] для стандартизації процесу збірки",
         "zh-cn": "修复了带有负函数值的错误（例如负温度）\n添加了集成测试用例和Ventcube模拟服务器\n改进的代码质量（ESLint）\n添加了（release-script）[https://github.com/AlCalzone/release-script]以标准化构建过程"
-      },
-      "1.1.1": {
-        "en": "Minor performance improvements",
-        "de": "Kleinere Leistungsverbesserungen",
-        "ru": "Незначительные улучшения производительности",
-        "pt": "Pequenas melhorias de desempenho",
-        "nl": "Kleine prestatieverbeteringen",
-        "fr": "Améliorations mineures des performances",
-        "it": "Piccoli miglioramenti delle prestazioni",
-        "es": "Mejoras de rendimiento menores",
-        "pl": "Drobne ulepszenia wydajności",
-        "uk": "Незначні покращення продуктивності",
-        "zh-cn": "轻微的性能改进"
       }
     },
     "titleLang": {
