@@ -31,8 +31,6 @@ jobs:
                   node-version: "22.x"
                   type-checking: true
                   lint: true
-                  # TypeScript component tests and package file validation
-                  test-command: npm test
 
     # Runs adapter tests against the Ventcube mock server on all supported node versions and OSes
     adapter-tests:
@@ -52,12 +50,11 @@ jobs:
                   node-version: ${{ matrix.node-version }}
                   os: ${{ matrix.os }}
                   build: true
-                  integration-test-command: ${{ matrix.os == 'windows-latest' && 'npm run test:integration:complete-win' || 'npm run test:integration:complete' }}
 
     # Deploys the final package to NPM and creates a GitHub release
     # when a commit on master is tagged with a version number.
-    # Publishing uses the NPM_TOKEN secret if it is set. Once npm Trusted Publishing
-    # is configured for this workflow, remove the npm-token input (see issue #407).
+    # Publishing uses npm Trusted Publishing, which has to be configured for this
+    # workflow (test-and-release.yml) at npmjs.com (see issue #407).
     deploy:
         needs: [check-and-lint, adapter-tests]
 
@@ -75,7 +72,6 @@ jobs:
         steps:
             - uses: ioBroker/testing-action-deploy@v1
               with:
-                  node-version: "22.x"
+                  node-version: "24.x"
                   build: true
-                  npm-token: ${{ secrets.NPM_TOKEN }}
                   github-token: ${{ secrets.GITHUB_TOKEN }}

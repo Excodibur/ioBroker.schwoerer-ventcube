@@ -1,7 +1,57 @@
 // @ts-nocheck
 const path = require("path");
 const { tests } = require("@iobroker/testing");
-const { exception } = require("console");
+const net = require("node:net");
+const fs = require("node:fs");
+const { fork } = require("node:child_process");
+
+const MOCK_PORT = 10502;
+const MOCK_DUMP_FILE = "mock_service_registers.json";
+let mockServer;
+
+/** Resolves once the Ventcube mock server accepts connections */
+function waitForMockServer(timeoutMs = 20000) {
+    const start = Date.now();
+    return new Promise((resolve, reject) => {
+        const attempt = () => {
+            const socket = net.connect(MOCK_PORT, "localhost");
+            socket.once("connect", () => {
+                socket.destroy();
+                resolve();
+            });
+            socket.once("error", () => {
+                socket.destroy();
+                if (Date.now() - start > timeoutMs) {
+                    reject(new Error("Ventcube mock server did not start"));
+                } else {
+                    setTimeout(attempt, 250);
+                }
+            });
+        };
+        attempt();
+    });
+}
+
+// Start the Ventcube mock server before and stop it after the integration tests
+before(async function () {
+    this.timeout(30000);
+    mockServer = fork(path.join(__dirname, "lib", "ventcube_mockserver.js"), [], {
+        cwd: path.join(__dirname, ".."),
+        stdio: ["ignore", "ignore", "inherit", "ipc"],
+    });
+    await waitForMockServer();
+});
+
+after(function () {
+    if (mockServer) {
+        mockServer.kill();
+    }
+    try {
+        fs.unlinkSync(path.join(__dirname, "..", MOCK_DUMP_FILE));
+    } catch {
+        // already removed by the mock server
+    }
+});
 
 function delay(t, val) {
     return new Promise(function(resolve) {

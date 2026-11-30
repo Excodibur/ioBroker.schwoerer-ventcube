@@ -38,7 +38,6 @@
     "@types/node": "^22.20.7",
     "@types/proxyquire": "^1.3.31",
     "@types/serialport": "^8.0.5",
-    "fkill-cli": "^8.0.0",
     "proxyquire": "^2.1.3",
     "rimraf": "^6.0.1",
     "source-map-support": "^0.5.21",
@@ -55,18 +54,13 @@
     "check": "npm run build -- --noEmit",
     "watch:ts": "tsc -p tsconfig.build.json --watch",
     "watch": "npm run watch:ts",
-    "test:ts": "mocha --config .mocharc.ts.json src/**/*.test.ts",
     "test:package": "mocha test/package --exit",
     "test:integration": "mocha test/integration --exit",
-    "test": "npm run test:ts && npm run test:package",
+    "test": "npm run test:unit && npm run test:package",
     "lint": "eslint -c eslint.config.mjs ",
     "release": "release-script",
     "mockserver": "node test/lib/ventcube_mockserver.js",
-    "test:integration:mock": "npm run mockserver &",
-    "test:integration:mock-win": "START /B \"\" npm run mockserver",
-    "test:integration:clean": "node node_modules/fkill-cli/cli.js -s :10502",
-    "test:integration:complete": "npm run test:integration:clean && npm run test:integration:mock && npm run test:integration && npm run test:integration:clean",
-    "test:integration:complete-win": "npm run test:integration:clean && npm run test:integration:mock-win && npm run test:integration && npm run test:integration:clean"
+    "test:unit": "mocha --config .mocharc.ts.json src/**/*.test.ts"
   },
   "bugs": {
     "url": "https://github.com/Excodibur/ioBroker.schwoerer-ventcube/issues"

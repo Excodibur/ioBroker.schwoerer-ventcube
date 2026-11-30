@@ -22,3 +22,6 @@ admin/i18n/flat.txt
 admin/i18n/*/flat.txt
 #ignore .commitinfo created by ioBroker release script
 .commitinfo
+
+# Ventcube mock server dump file (integration tests)
+mock_service_registers.json
