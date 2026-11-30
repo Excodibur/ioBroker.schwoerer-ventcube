@@ -16,8 +16,8 @@ export class Connector {
     private requestTimeoutMs: number;
     private isConnected = false;
     private isReconnecting = false;
-    private readTimerId: ReturnType<typeof setTimeout>;
-    private reconnectTimerId: ReturnType<typeof setTimeout>;
+    private readTimerId: ioBroker.Timeout | undefined;
+    private reconnectTimerId: ioBroker.Timeout | undefined;
 
     public constructor(
         ventcube: SchwoererVentcube,
@@ -66,12 +66,9 @@ export class Connector {
         this.socket.connect({ host: this.server, port: this.port });
         this.socket.setKeepAlive(true, 5000);
 
-        this.reconnectTimerId = setTimeout(
-            function (this: Connector) {
-                this.reconnect(++attempt);
-            }.bind(this),
-            this.reconnectDelayMs,
-        );
+        this.reconnectTimerId = this.context.setTimeout(() => {
+            this.reconnect(++attempt);
+        }, this.reconnectDelayMs);
     }
 
     private handleErrors(err: any): void {
@@ -129,12 +126,9 @@ export class Connector {
             }
         }
 
-        this.readTimerId = setTimeout(
-            function (this: Connector) {
-                this.readFunctionStates(callback);
-            }.bind(this),
-            this.readInterval * 1000,
-        );
+        this.readTimerId = this.context.setTimeout(() => {
+            this.readFunctionStates(callback);
+        }, this.readInterval * 1000);
     }
 
     public readDataFromHoldingRegister(
@@ -217,8 +211,8 @@ export class Connector {
     public close(): void {
         this.context.log.info('Shutting down connection.');
         this.context.setState('info.connection', false, true);
-        clearTimeout(this.reconnectTimerId);
-        clearTimeout(this.readTimerId);
+        this.context.clearTimeout(this.reconnectTimerId);
+        this.context.clearTimeout(this.readTimerId);
         this.socket.end();
     }
 }

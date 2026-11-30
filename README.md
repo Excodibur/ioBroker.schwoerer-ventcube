@@ -8,7 +8,7 @@
 ![Number of Installations (stable)](http://iobroker.live/badges/schwoerer-ventcube-stable.svg)
 
 [![Language grade: JavaScript](https://img.shields.io/lgtm/grade/javascript/g/Excodibur/ioBroker.schwoerer-ventcube.svg?logo=lgtm&logoWidth=18)](https://lgtm.com/projects/g/Excodibur/ioBroker.schwoerer-ventcube/context:javascript)
-![Github release status](https://github.com/Excodibur/iobroker.schwoerer-ventcube/workflows/Build%2C%20Test%20and%20Release/badge.svg)
+[![Test and Release](https://github.com/Excodibur/ioBroker.schwoerer-ventcube/actions/workflows/test-and-release.yml/badge.svg)](https://github.com/Excodibur/ioBroker.schwoerer-ventcube/actions/workflows/test-and-release.yml)
 
 [![Translation status](https://weblate.iobroker.net/widgets/adapters/-/schwoerer-ventcube/svg-badge.svg)](https://weblate.iobroker.net/engage/adapters/?utm_source=widget)
 
@@ -58,21 +58,17 @@ The ioBroker adapter was tested sucessfully with:
 | V01.10        | V02.26   | [Parameterliste_Modbus_TCP_03.2020](https://schwoerer-service.com/storage/files/Community/2020/Parameterliste_Modbus_TCP_032020.pdf) |
 
 ## Changelog
+<!--
+	Placeholder for the next version (at the beginning of the line):
+	### **WORK IN PROGRESS**
+-->
 ### **WORK IN PROGRESS**
-- (copilot) Adapter requires node.js >= 22 now
+- (copilot) Adapter requires node.js >= 22.12 now
+- (ioBroker-Bot) Adapter requires js-controller >= 6.0.11 now
 - (Excodibur) Adapter is tested with node.js 22, 24 and 26
 - (Excodibur) Dependencies have been updated
-- (Excodibur) Admin >= 7.6.17 is required now
-
-See [Changelog](https://github.com/Excodibur/ioBroker.schwoerer-ventcube/blob/master/CHANGELOG.md) for a list of all changes.
-
-<!--
-	Placeholder for the next version (add instead of version-number-headline below):
-	## __WORK IN PROGRESS__
--->
-
-### **WORK IN PROGRESS**
-- (ioBroker-Bot) Adapter requires js-controller >= 6.0.11 now.
+- (Excodibur) Admin >= 7.6.20 is required now
+- (Excodibur) Removed outdated admin UI files, the adapter uses jsonConfig only
 
 ### 1.4.2 (2021-08-08)
 * Removed test configuration from default adapter values

@@ -26,6 +26,7 @@
         "it": "Indirizzo Modbus corretto per la misurazione ***T6*** (edizione #60)[https://github.com/Excodibur/ioBroker.schwoerer-ventcube/issues/60], (PR #61)[https://github .com/Excodibur/ioBroker.schwoerer-ventcube/pull/61]\nAggiunta priorità di pianificazione ***Tier 2*** (introdotto con JS-Controller 3.3.0)\ntest aggiunti per Node.js 16 Support",
         "es": "Se corrigió la dirección Modbus para la medición ***T6*** (Problema # 60) [https://github.com/Excodibur/ioBroker.schwoerer-ventcube/issues/60], (PR # 61) [https:// github .com / Excodibur / ioBroker.schwoerer-ventcube / pull / 61] \nPrioridad de programación agregada ***Nivel 2*** (introducido con JS-Controller 3.3.0) \npruebas agregadas para el soporte de Node.js 16",
         "pl": "Poprawiony adres Modbus dla pomiaru ***T6*** (Wydanie #60)[https://github.com/Excodibur/ioBroker.schwoerer-ventcube/issues/60], (PR #61)[https://github .com/Excodibur/ioBroker.schwoerer-ventcube/pull/61]\nDodano priorytet planowania ***Poziom 2*** (wprowadzony z JS-Controller 3.3.0)\ndodane testy obsługi Node.js 16",
+        "uk": "Виправлено адресу Modbus для вимірювання ***T6*** (Issue #60)[https://github.com/Excodibur/ioBroker.schwoerer-ventcube/issues/60], (PR #61)[https://github.com/Excodibur/ioBroker.schwoerer-ventcube/pull/61]\nДодано пріоритет планування ***Tier 2*** (запроваджено в JS-Controller 3.3.0)\nдодано тести для підтримки Node.js 16",
         "zh-cn": "修正 ***T6*** 测量的 Modbus 地址（问题 #60）[https://github.com/Excodibur/ioBroker.schwoerer-ventcube/issues/60]，（PR #61）[https://github.com/Excodibur/ioBroker.schwoerer-ventcube/issues/60] .com/Excodibur/ioBroker.schwoerer-ventcube/pull/61]\n添加调度优先级***Tier 2***（JS-Controller 3.3.0引入）\n添加了对 Node.js 16 支持的测试"
       },
       "1.4.0": {
@@ -38,6 +39,7 @@
         "it": "Aggiunto supporto per Admin 5",
         "es": "Se agregó compatibilidad con Admin 5",
         "pl": "Dodano obsługę administratora 5",
+        "uk": "Додано підтримку Admin 5",
         "zh-cn": "添加了Admin 5支持"
       },
       "1.3.0": {
@@ -50,6 +52,7 @@
         "it": "Aggiunto nuovo parametro ***timeout richiesta*** \nAggiunto canale informativo per informare sullo stato dell'adattatore\nRuoli di stato ridefiniti per descrivere meglio i dati disponibili\nMiglioramenti al processo di terminazione dell'adattatore",
         "es": "Se agregó un nuevo parámetro ***tiempo de espera de solicitud*** \nCanal de información agregado para informar sobre el estado del adaptador\nRoles estatales redefinidos para describir mejor los datos disponibles\nMejoras en el proceso de terminación del adaptador",
         "pl": "Dodano nowy parametr ***limit czasu żądania*** \nDodano kanał informacyjny informujący o stanie karty\nPonownie zdefiniowano role stanu, aby lepiej opisać dostępne dane\nUlepszenia procesu zakończenia adaptera",
+        "uk": "Додано новий параметр ***request timeout***\nДодано інформаційний канал для повідомлення про стан адаптера\nПеревизначено ролі станів для кращого опису доступних даних\nПокращено процес завершення роботи адаптера",
         "zh-cn": "添加了新参数***请求超时***\n添加了信息通道以通知适配器状态\n重新定义状态角色以更好地描述可用数据\n适配器终止过程的改进"
       },
       "1.2.0": {
@@ -62,6 +65,7 @@
         "it": "Aggiunto comportamento di riconnessione mancante nel caso in cui Ventcube non sia raggiungibile\nAggiunte impostazioni di connessione per un nuovo comportamento di riconnessione\nPagina delle impostazioni del layout rielaborato\nRisolto il problema con la gestione della connessione mock-server e i test di integrazione di Windows\nTest di integrazione spostati (Windows, Linux, OSX) da Travis a Github Actions",
         "es": "Se agregó un comportamiento de reconexión faltante en caso de que Ventcube no sea accesible\nSe agregaron configuraciones de conexión para un nuevo comportamiento de reconexión\nDiseño reelaborado de la página de configuración de ouf\nManejo de conexión de servidor simulado fijo y pruebas de integración de Windows\nPruebas de integración movidas (Windows, Linux, OSX) de Travis a Acciones de Github",
         "pl": "Dodano brakujące zachowanie ponownego połączenia w przypadku, gdy Ventcube jest nieosiągalny\nDodano ustawienia połączenia dla nowego zachowania ponownego łączenia\nPrzerobiony układ strony ustawień\nNaprawiono obsługę połączenia z serwerem próbnym i testy integracji systemu Windows\nPrzeniesiono testy integracji (Windows, Linux, OSX) z Travis do Github Actions",
+        "uk": "Додано відсутню поведінку повторного підключення, якщо Ventcube недоступний\nДодано налаштування з'єднання для нової поведінки повторного підключення\nПереосмислено макет сторінки налаштувань\nВиправлено обробку з'єднань mock-сервера та інтеграційні тести для Windows\nІнтеграційні тести (Windows, Linux, OSX) перенесено з Travis до Github Actions",
         "zh-cn": "在无法访问Ventcube的情况下添加了丢失的重新连接行为\n为新的重新连接行为添加了连接设置\n重做的版面设置页面\n修复了模拟服务器连接处理和Windows集成测试\n将集成测试（Windows，Linux，OSX）从Travis移至Github Actions"
       },
       "1.1.2": {
@@ -74,6 +78,7 @@
         "it": "Risolti bug con valori di funzione negativi (es. Temperature negative)\nAggiunti casi di test di integrazione e mockserver di Ventcube\nQualità del codice migliorata (ESLint)\nAggiunto (release-script) [https://github.com/AlCalzone/release-script] per standardizzare il processo di compilazione",
         "es": "Errores corregidos con valores de función negativos (por ejemplo, temperaturas negativas)\nSe agregaron casos de prueba de integración y Ventcube mockserver\nCalidad de código mejorada (ESLint)\nSe agregó (release-script) [https://github.com/AlCalzone/release-script] para estandarizar el proceso de compilación",
         "pl": "Naprawiono błędy z ujemnymi wartościami funkcji (np. Ujemne temperatury)\nDodano testy integracji i mockerver Ventcube\nPoprawiona jakość kodu (ESLint)\nDodano (release-script) [https://github.com/AlCalzone/release-script] w celu ujednolicenia procesu budowania",
+        "uk": "Виправлено помилки з від'ємними значеннями функцій (наприклад, від'ємні температури)\nДодано інтеграційні тести та mock-сервер Ventcube\nПокращено якість коду (ESLint)\nДодано (release-script)[https://github.com/AlCalzone/release-script] для стандартизації процесу збірки",
         "zh-cn": "修复了带有负函数值的错误（例如负温度）\n添加了集成测试用例和Ventcube模拟服务器\n改进的代码质量（ESLint）\n添加了（release-script）[https://github.com/AlCalzone/release-script]以标准化构建过程"
       },
       "1.1.1": {
@@ -86,6 +91,7 @@
         "it": "Piccoli miglioramenti delle prestazioni",
         "es": "Mejoras de rendimiento menores",
         "pl": "Drobne ulepszenia wydajności",
+        "uk": "Незначні покращення продуктивності",
         "zh-cn": "轻微的性能改进"
       }
     },
@@ -147,7 +153,7 @@
     ],
     "globalDependencies": [
       {
-        "admin": ">=7.6.17"
+        "admin": ">=7.6.20"
       }
     ]
   },
