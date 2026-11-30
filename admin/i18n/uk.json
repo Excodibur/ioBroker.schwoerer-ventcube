@@ -1,0 +1,14 @@
+{
+    "advanced functions": "Розширені функції",
+    "advanced settings": "Розширені налаштування",
+    "basic settings": "Основні налаштування",
+    "connection settings": "Налаштування з'єднання",
+    "description advanced functions": "Окрім базових функцій Ventcube, буде отримано додаткову інформацію, наприклад інформацію/параметри щодо опалення, охолодження, ресурсу вентилятора та налаштувань програм. Використовуйте обережно!",
+    "interval": "Інтервал оновлення (с)",
+    "port": "Порт",
+    "reconnect attempts": "Спроби повторного підключення",
+    "reconnect delay ms": "Затримка між спробами повторного підключення (мс)",
+    "request timeout": "Тайм-аут запиту в мілісекундах",
+    "schwoerer-ventcube adapter settings": "Налаштування адаптера schwoerer-ventcube",
+    "server": "Сервер"
+}

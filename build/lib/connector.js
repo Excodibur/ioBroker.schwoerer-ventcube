@@ -35,9 +35,9 @@ class Connector {
         this.context.log.info(`Attempting to reconnect to server. (attempt ${attempt + 1} out of ${this.reconnectAttempts})`);
         this.socket.connect({ host: this.server, port: this.port });
         this.socket.setKeepAlive(true, 5000);
-        this.reconnectTimerId = setTimeout(function () {
+        this.reconnectTimerId = this.context.setTimeout(() => {
             this.reconnect(++attempt);
-        }.bind(this), this.reconnectDelayMs);
+        }, this.reconnectDelayMs);
     }
     handleErrors(err) {
         if (Modbus.errors.isUserRequestError(err)) {
@@ -88,9 +88,9 @@ class Connector {
                 this.readDataFromHoldingRegister(callback, func, attributes.modbus_r);
             }
         }
-        this.readTimerId = setTimeout(function () {
+        this.readTimerId = this.context.setTimeout(() => {
             this.readFunctionStates(callback);
-        }.bind(this), this.readInterval * 1000);
+        }, this.readInterval * 1000);
     }
     readDataFromHoldingRegister(callback, func, register, fields = 1) {
         this.context.log.silly(`Reading register: ${register}`);
@@ -154,8 +154,8 @@ class Connector {
     close() {
         this.context.log.info('Shutting down connection.');
         this.context.setState('info.connection', false, true);
-        clearTimeout(this.reconnectTimerId);
-        clearTimeout(this.readTimerId);
+        this.context.clearTimeout(this.reconnectTimerId);
+        this.context.clearTimeout(this.readTimerId);
         this.socket.end();
     }
 }

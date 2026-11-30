@@ -9,7 +9,6 @@ Several npm scripts are predefined for your convenience. You can run them using 
 | Script name                     | Description                                                                               |
 |---------------------------------|-------------------------------------------------------------------------------------------|
 | `build`                         | Re-compile the TypeScript sources.                                                        |
-| `build:lang`                    | Build language files to admin/i18n from words.js                                          |
 | `watch`                         | Re-compile the TypeScript sources and watch for changes.                                  |
 | `mockserver`                    | Start a Ventcube (Modbus) mock-server on localhost:10502                                  |
 | `test:ts`                       | Executes the tests you defined in `*.test.ts` files.                                      |
