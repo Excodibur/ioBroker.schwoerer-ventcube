@@ -67,6 +67,7 @@ The ioBroker adapter was tested sucessfully with:
 - (ioBroker-Bot) Adapter requires js-controller >= 6.0.11 now
 - (Excodibur) Adapter is tested with node.js 22, 24 and 26
 - (Excodibur) Dependencies have been updated
+- (Excodibur) Updated Modbus library jsmodbus to 5.x
 - (Excodibur) Admin >= 7.6.20 is required now
 - (Excodibur) Removed outdated admin UI files, the adapter uses jsonConfig only
 
