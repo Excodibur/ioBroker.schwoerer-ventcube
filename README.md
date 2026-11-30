@@ -63,11 +63,11 @@ The ioBroker adapter was tested sucessfully with:
 	### **WORK IN PROGRESS**
 -->
 ### **WORK IN PROGRESS**
-- (copilot) Adapter requires node.js >= 22 now
+- (copilot) Adapter requires node.js >= 22.12 now
 - (ioBroker-Bot) Adapter requires js-controller >= 6.0.11 now
 - (Excodibur) Adapter is tested with node.js 22, 24 and 26
 - (Excodibur) Dependencies have been updated
-- (Excodibur) Admin >= 7.6.17 is required now
+- (Excodibur) Admin >= 7.6.20 is required now
 - (Excodibur) Removed outdated admin UI files, the adapter uses jsonConfig only
 
 ### 1.4.2 (2021-08-08)
